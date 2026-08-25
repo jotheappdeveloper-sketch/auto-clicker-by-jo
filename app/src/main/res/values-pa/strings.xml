@@ -1,0 +1,26 @@
+<resources>
+    <string name="welcome_title">Auto Clicker By Jo</string>
+    <string name="welcome_description">ਤੁਹਾਡੇ ਬਣਾਏ ਟੈਪ, ਸਵਾਈਪ, ਫਲੋਟਿੰਗ ਕੰਟਰੋਲ, ਵਾਲਿਊਮ ਲਾਕ ਅਤੇ ਬੈਟਰੀ ਫੁੱਲ ਅਲਾਰਮ ਲਈ ਸਧਾਰਣ ਟੂਲ।</string>
+    <string name="get_started">ਸ਼ੁਰੂ ਕਰੋ</string>
+    <string name="language_screen_title">ਐਪ ਭਾਸ਼ਾ ਚੁਣੋ</string>
+    <string name="language_screen_subtitle">Auto Clicker By Jo ਵਿੱਚ ਵਰਤਣ ਵਾਲੀ ਭਾਸ਼ਾ ਚੁਣੋ।</string>
+    <string name="language_continue">ਜਾਰੀ ਰੱਖੋ</string>
+    <string name="language">ਭਾਸ਼ਾ</string>
+    <string name="change_language">ਭਾਸ਼ਾ ਬਦਲੋ</string>
+    <string name="language_changed_message">ਭਾਸ਼ਾ ਅਪਡੇਟ ਹੋ ਗਈ</string>
+    <string name="prominent_disclosure">ਮਹੱਤਵਪੂਰਨ ਜਾਣਕਾਰੀ</string>
+    <string name="accessibility_service_use">Accessibility Service ਵਰਤੋਂ</string>
+    <string name="accessibility_disclosure_body">ਇਹ ਐਪ ਸਿਰਫ਼ ਤੁਹਾਡੇ ਬਣਾਏ ਅਤੇ ਸ਼ੁਰੂ ਕੀਤੇ ਟੈਪ ਅਤੇ ਸਵਾਈਪ ਚਲਾਉਣ ਲਈ Android Accessibility Service ਵਰਤਦਾ ਹੈ।\n\nਮਹੱਤਵਪੂਰਨ ਵੇਰਵੇ:\n- ਸਰਵਿਸ ਸਿਰਫ਼ ਸਕ੍ਰੀਨ ਤੇ ਰੱਖੇ ਜੈਸਚਰ ਚਲਾਉਂਦੀ ਹੈ।\n- ਪਾਸਵਰਡ, ਸੁਨੇਹੇ, ਕਾਰਡ ਜਾਣਕਾਰੀ ਜਾਂ ਸਕ੍ਰੀਨ ਸਮੱਗਰੀ ਨਹੀਂ ਪੜ੍ਹਦੀ।\n- ਵਿੰਡੋ ਸਮੱਗਰੀ ਜਾਂ ਕੀਸਟ੍ਰੋਕ ਨਹੀਂ ਲੈਂਦੀ।\n- ਤੁਹਾਡੀ ਮਨਜ਼ੂਰੀ ਤੋਂ ਬਿਨਾ ਆਪਣੇ ਆਪ ਕਾਰਵਾਈ ਨਹੀਂ ਕਰਦੀ।\n- ਸਿਸਟਮ Accessibility ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਕਦੇ ਵੀ ਬੰਦ ਕਰ ਸਕਦੇ ਹੋ।</string>
+    <string name="i_understand_continue">ਮੈਂ ਸਮਝ ਗਿਆ, ਜਾਰੀ ਰੱਖੋ</string>
+    <string name="overlay_permission_title">ਓਵਰਲੇ ਇਜਾਜ਼ਤ</string>
+    <string name="draw_over_other_apps">ਹੋਰ ਐਪਾਂ ਉੱਤੇ ਦਿਖਾਓ</string>
+    <string name="overlay_disclosure_body">ਓਵਰਲੇ ਇਜਾਜ਼ਤ ਹੋਰ ਐਪਾਂ ਉੱਤੇ ਫਲੋਟਿੰਗ ਕੰਟਰੋਲ, ਕੈਪਚਰ ਗਾਈਡ ਅਤੇ ਮਾਰਕਰ ਦਿਖਾਉਂਦੀ ਹੈ।\n\nਮਹੱਤਵਪੂਰਨ ਵੇਰਵੇ:\n- ਚਾਲੂ ਹੋਣ ਤੇ ਓਵਰਲੇ ਦਿਖਾਈ ਦਿੰਦਾ ਹੈ।\n- ਤੁਸੀਂ ਇਸ ਨੂੰ ਕਦੇ ਵੀ ਬੰਦ ਕਰ ਸਕਦੇ ਹੋ।\n- ਓਵਰਲੇ ਸਕ੍ਰੀਨ, ਆਡੀਓ, ਵੀਡੀਓ ਜਾਂ ਕੀ ਪ੍ਰੈਸ ਰਿਕਾਰਡ ਨਹੀਂ ਕਰਦਾ।</string>
+    <string name="safety_control_guide">ਸੁਰੱਖਿਆ ਅਤੇ ਕੰਟਰੋਲ ਗਾਈਡ</string>
+    <string name="you_are_in_control">ਕੰਟਰੋਲ ਤੁਹਾਡੇ ਕੋਲ ਹੈ</string>
+    <string name="safety_guide_body">ਸੁਰੱਖਿਅਤ ਵਰਤੋਂ ਲਈ ਇਹ ਗੱਲਾਂ ਯਾਦ ਰੱਖੋ:\n\n- ਐਮਰਜੈਂਸੀ ਸਟਾਪ: ਫਲੋਟਿੰਗ FAB ਜਾਂ ਨੋਟੀਫਿਕੇਸ਼ਨ ਵਿੱਚ STOP ਦਬਾਓ।\n- ਲਾਕ ਸਕ੍ਰੀਨ ਆਟੋ-ਸਟਾਪ: ਡਿਵਾਈਸ ਲਾਕ ਜਾਂ ਸਕ੍ਰੀਨ ਬੰਦ ਹੋਣ ਤੇ ਕਲਿਕਰ ਰੁਕਦਾ ਹੈ।\n- ਵੱਧ ਤੋਂ ਵੱਧ ਸਮਾਂ: ਟਾਈਮਡ ਰਨ 60 ਮਿੰਟ ਤੱਕ ਸੀਮਿਤ ਹਨ।\n- ਦਿਖਣ ਵਾਲਾ UI: ਆਟੋਮੇਸ਼ਨ ਲੁਕ ਕੇ ਜਾਂ ਗੁਪਤ ਤੌਰ ਤੇ ਨਹੀਂ ਚੱਲਦੀ।</string>
+    <string name="im_ready">ਮੈਂ ਤਿਆਰ ਹਾਂ</string>
+    <string name="settings">ਸੈਟਿੰਗਾਂ</string>
+    <string name="general">ਆਮ</string>
+    <string name="save">ਸੇਵ ਕਰੋ</string>
+    <string name="cancel">ਰੱਦ ਕਰੋ</string>
+</resources>

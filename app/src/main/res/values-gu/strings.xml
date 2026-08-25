@@ -1,0 +1,26 @@
+<resources>
+    <string name="welcome_title">Auto Clicker By Jo</string>
+    <string name="welcome_description">તમે બનાવેલા ટેપ, સ્વાઇપ, ફ્લોટિંગ કંટ્રોલ, વોલ્યુમ લોક અને બેટરી ફુલ એલાર્મ માટે સરળ સાધન.</string>
+    <string name="get_started">શરૂ કરો</string>
+    <string name="language_screen_title">એપ ભાષા પસંદ કરો</string>
+    <string name="language_screen_subtitle">Auto Clicker By Jo માં વાપરવાની ભાષા પસંદ કરો.</string>
+    <string name="language_continue">ચાલુ રાખો</string>
+    <string name="language">ભાષા</string>
+    <string name="change_language">ભાષા બદલો</string>
+    <string name="language_changed_message">ભાષા અપડેટ થઈ</string>
+    <string name="prominent_disclosure">મહત્વની માહિતી</string>
+    <string name="accessibility_service_use">Accessibility Service ઉપયોગ</string>
+    <string name="accessibility_disclosure_body">આ એપ માત્ર તમે બનાવેલા અને શરૂ કરેલા ટેપ અને સ્વાઇપ ચલાવવા માટે Android Accessibility Service વાપરે છે.\n\nમહત્વની વિગતો:\n- સર્વિસ માત્ર સ્ક્રીન પર મૂકેલા જેશ્ચર ચલાવે છે.\n- પાસવર્ડ, મેસેજ, કાર્ડ માહિતી અથવા સ્ક્રીન સામગ્રી વાંચતી નથી.\n- વિન્ડો સામગ્રી અથવા કીસ્ટ્રોક લેતી નથી.\n- તમારી મંજૂરી વગર પોતે કામગીરી કરતી નથી.\n- સિસ્ટમ Accessibility સેટિંગમાં ક્યારે પણ બંધ કરી શકો છો.</string>
+    <string name="i_understand_continue">હું સમજ્યો, ચાલુ રાખો</string>
+    <string name="overlay_permission_title">ઓવરલે પરવાનગી</string>
+    <string name="draw_over_other_apps">બીજી એપ્સ ઉપર બતાવો</string>
+    <string name="overlay_disclosure_body">ઓવરલે પરવાનગી બીજી એપ્સ ઉપર ફ્લોટિંગ કંટ્રોલ, કૅપ્ચર ગાઇડ અને માર્કર બતાવે છે.\n\nમહત્વની વિગતો:\n- સક્રિય હોય ત્યારે ઓવરલે દેખાય છે.\n- તમે તેને ક્યારે પણ બંધ કરી શકો છો.\n- ઓવરલે સ્ક્રીન, ઓડિયો, વિડિયો અથવા કી પ્રેસ રેકોર્ડ કરતું નથી.</string>
+    <string name="safety_control_guide">સુરક્ષા અને નિયંત્રણ માર્ગદર્શિકા</string>
+    <string name="you_are_in_control">નિયંત્રણ તમારા હાથમાં છે</string>
+    <string name="safety_guide_body">સુરક્ષિત અનુભવ માટે આ યાદ રાખો:\n\n- ઇમરજન્સી સ્ટોપ: ફ્લોટિંગ FAB અથવા નોટિફિકેશનમાં STOP દબાવો.\n- લોક સ્ક્રીન ઓટો-સ્ટોપ: ડિવાઇસ લોક થાય અથવા સ્ક્રીન બંધ થાય તો ક્લિકર અટકે છે.\n- મહત્તમ સમય: ટાઇમ્ડ રન 60 મિનિટ સુધી મર્યાદિત છે.\n- દેખાતું UI: ઓટોમેશન છૂપાઈને અથવા ગુપ્ત રીતે ચાલતું નથી.</string>
+    <string name="im_ready">હું તૈયાર છું</string>
+    <string name="settings">સેટિંગ્સ</string>
+    <string name="general">સામાન્ય</string>
+    <string name="save">સેવ કરો</string>
+    <string name="cancel">રદ કરો</string>
+</resources>

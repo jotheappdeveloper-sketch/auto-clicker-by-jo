@@ -1,0 +1,26 @@
+<resources>
+    <string name="welcome_title">Auto Clicker By Jo</string>
+    <string name="welcome_description">آپ کے بنائے ہوئے ٹیپ، سوائپ، فلوٹنگ کنٹرول، والیوم لاک اور بیٹری فل الارم کے لیے آسان ٹول۔</string>
+    <string name="get_started">شروع کریں</string>
+    <string name="language_screen_title">ایپ کی زبان منتخب کریں</string>
+    <string name="language_screen_subtitle">Auto Clicker By Jo میں استعمال کی جانے والی زبان منتخب کریں۔</string>
+    <string name="language_continue">جاری رکھیں</string>
+    <string name="language">زبان</string>
+    <string name="change_language">زبان تبدیل کریں</string>
+    <string name="language_changed_message">زبان اپ ڈیٹ ہو گئی</string>
+    <string name="prominent_disclosure">اہم وضاحت</string>
+    <string name="accessibility_service_use">Accessibility Service کا استعمال</string>
+    <string name="accessibility_disclosure_body">یہ ایپ صرف آپ کے بنائے اور شروع کیے گئے ٹیپ اور سوائپ چلانے کے لیے Android Accessibility Service استعمال کرتی ہے۔\n\nاہم تفصیلات:\n- سروس صرف اسکرین پر رکھے گئے جیسچر چلاتی ہے۔\n- یہ پاس ورڈ، پیغامات، کارڈ معلومات یا اسکرین مواد نہیں پڑھتی۔\n- یہ ونڈو مواد یا کی اسٹروک نہیں لیتی۔\n- آپ کی اجازت کے بغیر خودکار کام نہیں کرتی۔\n- آپ اسے سسٹم Accessibility سیٹنگز میں کبھی بھی بند کر سکتے ہیں۔</string>
+    <string name="i_understand_continue">میں سمجھ گیا، جاری رکھیں</string>
+    <string name="overlay_permission_title">اوورلے اجازت</string>
+    <string name="draw_over_other_apps">دوسری ایپس کے اوپر دکھائیں</string>
+    <string name="overlay_disclosure_body">اوورلے اجازت دوسری ایپس کے اوپر فلوٹنگ کنٹرول، کیپچر گائیڈ اور مارکر دکھاتی ہے۔\n\nاہم تفصیلات:\n- فعال ہونے پر اوورلے نظر آتا ہے۔\n- آپ اسے کبھی بھی بند کر سکتے ہیں۔\n- اوورلے اسکرین، آڈیو، ویڈیو یا کی پریس ریکارڈ نہیں کرتا۔</string>
+    <string name="safety_control_guide">حفاظت اور کنٹرول گائیڈ</string>
+    <string name="you_are_in_control">کنٹرول آپ کے پاس ہے</string>
+    <string name="safety_guide_body">محفوظ استعمال کے لیے یہ باتیں یاد رکھیں:\n\n- ایمرجنسی اسٹاپ: فلوٹنگ FAB یا نوٹیفکیشن میں STOP دبائیں۔\n- لاک اسکرین آٹو اسٹاپ: ڈیوائس لاک یا اسکرین بند ہو تو کلکر رک جاتا ہے۔\n- زیادہ سے زیادہ وقت: ٹائمڈ رنز 60 منٹ تک محدود ہیں۔\n- نظر آنے والا UI: آٹومیشن چھپ کر یا خفیہ طور پر نہیں چلتی۔</string>
+    <string name="im_ready">میں تیار ہوں</string>
+    <string name="settings">سیٹنگز</string>
+    <string name="general">عام</string>
+    <string name="save">محفوظ کریں</string>
+    <string name="cancel">منسوخ</string>
+</resources>

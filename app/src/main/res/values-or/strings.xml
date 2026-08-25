@@ -1,0 +1,26 @@
+<resources>
+    <string name="welcome_title">Auto Clicker By Jo</string>
+    <string name="welcome_description">ଆପଣ ସୃଷ୍ଟି କରିଥିବା ଟ୍ୟାପ, ସ୍ୱାଇପ, ଫ୍ଲୋଟିଂ କଣ୍ଟ୍ରୋଲ, ଭଲ୍ୟୁମ ଲକ ଏବଂ ବ୍ୟାଟେରି ଫୁଲ ଆଲାର୍ମ ପାଇଁ ସରଳ ଟୁଲ।</string>
+    <string name="get_started">ଆରମ୍ଭ କରନ୍ତୁ</string>
+    <string name="language_screen_title">ଆପ୍ ଭାଷା ବାଛନ୍ତୁ</string>
+    <string name="language_screen_subtitle">Auto Clicker By Jo ରେ ବ୍ୟବହାର କରିବାକୁ ଭାଷା ବାଛନ୍ତୁ।</string>
+    <string name="language_continue">ଜାରି ରଖନ୍ତୁ</string>
+    <string name="language">ଭାଷା</string>
+    <string name="change_language">ଭାଷା ବଦଳାନ୍ତୁ</string>
+    <string name="language_changed_message">ଭାଷା ଅପଡେଟ୍ ହୋଇଛି</string>
+    <string name="prominent_disclosure">ମୁଖ୍ୟ ସୂଚନା</string>
+    <string name="accessibility_service_use">Accessibility Service ବ୍ୟବହାର</string>
+    <string name="accessibility_disclosure_body">ଏହି ଆପ୍ କେବଳ ଆପଣ ସୃଷ୍ଟି କରି ଆରମ୍ଭ କରିଥିବା ଟ୍ୟାପ ଏବଂ ସ୍ୱାଇପ କାର୍ଯ୍ୟ ପାଇଁ Android Accessibility Service ବ୍ୟବହାର କରେ।\n\nମୁଖ୍ୟ ବିବରଣୀ:\n- ସେବା କେବଳ ଆପଣ ସ୍କ୍ରିନରେ ରଖିଥିବା ଜେସ୍ଚର ଚଲାଏ।\n- ପାସୱାର୍ଡ, ମେସେଜ, କାର୍ଡ ସୂଚନା କିମ୍ବା ସ୍କ୍ରିନ ବିଷୟବସ୍ତୁ ପଢେ ନାହିଁ।\n- ୱିଣ୍ଡୋ ବିଷୟବସ୍ତୁ କିମ୍ବା କୀସ୍ଟ୍ରୋକ ନେଉନାହିଁ।\n- ଆପଣଙ୍କ ସମ୍ମତି ବିନା ନିଜେ କାମ କରେ ନାହିଁ।\n- ସିଷ୍ଟମ Accessibility ସେଟିଂରେ କେବେ ବି ବନ୍ଦ କରିପାରିବେ।</string>
+    <string name="i_understand_continue">ମୁଁ ବୁଝିଲି, ଜାରି ରଖନ୍ତୁ</string>
+    <string name="overlay_permission_title">ଓଭରଲେ ଅନୁମତି</string>
+    <string name="draw_over_other_apps">ଅନ୍ୟ ଆପ୍ ଉପରେ ଦେଖାନ୍ତୁ</string>
+    <string name="overlay_disclosure_body">ଓଭରଲେ ଅନୁମତି ଅନ୍ୟ ଆପ୍ ଉପରେ ଫ୍ଲୋଟିଂ କଣ୍ଟ୍ରୋଲ, କ୍ୟାପଚର ଗାଇଡ ଏବଂ ମାର୍କର ଦେଖାଏ।\n\nମୁଖ୍ୟ ବିବରଣୀ:\n- ସକ୍ରିୟ ଥିଲେ ଓଭରଲେ ଦେଖାଯାଏ।\n- ଆପଣ କେବେ ବି ବନ୍ଦ କରିପାରିବେ।\n- ଓଭରଲେ ସ୍କ୍ରିନ, ଅଡିଓ, ଭିଡିଓ କିମ୍ବା କୀ ପ୍ରେସ ରେକର୍ଡ କରେ ନାହିଁ।</string>
+    <string name="safety_control_guide">ସୁରକ୍ଷା ଏବଂ ନିୟନ୍ତ୍ରଣ ଗାଇଡ</string>
+    <string name="you_are_in_control">ନିୟନ୍ତ୍ରଣ ଆପଣଙ୍କ ପାଖରେ ଅଛି</string>
+    <string name="safety_guide_body">ସୁରକ୍ଷିତ ଅନୁଭବ ପାଇଁ ଏହିଗୁଡ଼ିକ ମନେ ରଖନ୍ତୁ:\n\n- ଜରୁରୀ ବନ୍ଦ: ଫ୍ଲୋଟିଂ FAB କିମ୍ବା ନୋଟିଫିକେସନର STOP ଦବାନ୍ତୁ।\n- ଲକ ସ୍କ୍ରିନ ଅଟୋ-ଷ୍ଟପ: ଡିଭାଇସ ଲକ କିମ୍ବା ସ୍କ୍ରିନ ବନ୍ଦ ହେଲେ କ୍ଲିକର ରୁକେ।\n- ସର୍ବାଧିକ ସମୟ: ଟାଇମ୍ଡ ରନ 60 ମିନିଟ ମଧ୍ୟରେ ସୀମିତ।\n- ଦେଖାଯାଉଥିବା UI: ଅଟୋମେସନ ଲୁଚି କିମ୍ବା ଗୁପ୍ତ ଭାବେ ଚାଲେ ନାହିଁ।</string>
+    <string name="im_ready">ମୁଁ ପ୍ରସ୍ତୁତ</string>
+    <string name="settings">ସେଟିଂସ୍</string>
+    <string name="general">ସାଧାରଣ</string>
+    <string name="save">ସେଭ୍ କରନ୍ତୁ</string>
+    <string name="cancel">ବାତିଲ୍</string>
+</resources>

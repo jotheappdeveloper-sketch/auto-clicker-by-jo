@@ -1,0 +1,26 @@
+<resources>
+    <string name="welcome_title">Auto Clicker By Jo</string>
+    <string name="welcome_description">আপনার তৈরি ট্যাপ, সোয়াইপ, ভাসমান কন্ট্রোল, ভলিউম লক এবং ব্যাটারি ফুল অ্যালার্মের জন্য একটি সহজ টুল।</string>
+    <string name="get_started">শুরু করুন</string>
+    <string name="language_screen_title">অ্যাপের ভাষা বেছে নিন</string>
+    <string name="language_screen_subtitle">Auto Clicker By Jo-তে ব্যবহার করতে চান এমন ভাষা নির্বাচন করুন।</string>
+    <string name="language_continue">চালিয়ে যান</string>
+    <string name="language">ভাষা</string>
+    <string name="change_language">ভাষা পরিবর্তন করুন</string>
+    <string name="language_changed_message">ভাষা আপডেট হয়েছে</string>
+    <string name="prominent_disclosure">গুরুত্বপূর্ণ প্রকাশনা</string>
+    <string name="accessibility_service_use">Accessibility Service ব্যবহার</string>
+    <string name="accessibility_disclosure_body">এই অ্যাপ শুধুমাত্র আপনার তৈরি ও চালু করা ট্যাপ এবং সোয়াইপ চালানোর জন্য Android Accessibility Service ব্যবহার করে।\n\nগুরুত্বপূর্ণ তথ্য:\n- সার্ভিস শুধুমাত্র আপনার বসানো জেসচার চালায়।\n- এটি পাসওয়ার্ড, মেসেজ, কার্ড তথ্য বা স্ক্রিন কনটেন্ট পড়ে না।\n- এটি উইন্ডো কনটেন্ট বা কীস্ট্রোক নেয় না।\n- আপনার সম্মতি ছাড়া নিজে থেকে কাজ করে না।\n- সিস্টেম Accessibility সেটিং থেকে যেকোনো সময় বন্ধ করতে পারেন।</string>
+    <string name="i_understand_continue">আমি বুঝেছি, চালিয়ে যান</string>
+    <string name="overlay_permission_title">ওভারলে অনুমতি</string>
+    <string name="draw_over_other_apps">অন্যান্য অ্যাপের উপর দেখান</string>
+    <string name="overlay_disclosure_body">ওভারলে অনুমতি অন্যান্য অ্যাপের উপর ভাসমান কন্ট্রোল, ক্যাপচার গাইড এবং মার্কার দেখায়।\n\nগুরুত্বপূর্ণ তথ্য:\n- সক্রিয় হলে ওভারলে দেখা যায়।\n- যেকোনো সময় বন্ধ করতে পারেন।\n- ওভারলে স্ক্রিন, অডিও, ভিডিও বা কী প্রেস রেকর্ড করে না।</string>
+    <string name="safety_control_guide">নিরাপত্তা ও নিয়ন্ত্রণ গাইড</string>
+    <string name="you_are_in_control">নিয়ন্ত্রণ আপনার হাতে</string>
+    <string name="safety_guide_body">নিরাপদ ব্যবহারের জন্য এই নির্দেশনা মনে রাখুন:\n\n- জরুরি বন্ধ: ভাসমান FAB বা নোটিফিকেশনের STOP চাপুন।\n- লক স্ক্রিন অটো-স্টপ: ডিভাইস লক বা স্ক্রিন বন্ধ হলে ক্লিকার থামে।\n- সর্বোচ্চ সময়: টাইমড রান সর্বোচ্চ 60 মিনিট।\n- দৃশ্যমান UI: অটোমেশন গোপনে বা লুকিয়ে চলে না।</string>
+    <string name="im_ready">আমি প্রস্তুত</string>
+    <string name="settings">সেটিংস</string>
+    <string name="general">সাধারণ</string>
+    <string name="save">সংরক্ষণ করুন</string>
+    <string name="cancel">বাতিল</string>
+</resources>

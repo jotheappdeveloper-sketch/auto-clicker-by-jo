@@ -1,0 +1,26 @@
+<resources>
+    <string name="welcome_title">Auto Clicker By Jo</string>
+    <string name="welcome_description">നിങ്ങൾ സൃഷ്ടിക്കുന്ന ടാപ്പുകൾ, സ്വൈപ്പുകൾ, ഫ്ലോട്ടിംഗ് നിയന്ത്രണങ്ങൾ, വോള്യം ലോക്ക്, ബാറ്ററി ഫുൾ അലാരം എന്നിവയ്ക്കുള്ള ലളിതമായ ഉപകരണം.</string>
+    <string name="get_started">ആരംഭിക്കുക</string>
+    <string name="language_screen_title">ആപ്പ് ഭാഷ തിരഞ്ഞെടുക്കുക</string>
+    <string name="language_screen_subtitle">Auto Clicker By Jo-ൽ ഉപയോഗിക്കേണ്ട ഭാഷ തിരഞ്ഞെടുക്കുക.</string>
+    <string name="language_continue">തുടരുക</string>
+    <string name="language">ഭാഷ</string>
+    <string name="change_language">ഭാഷ മാറ്റുക</string>
+    <string name="language_changed_message">ഭാഷ അപ്ഡേറ്റ് ചെയ്തു</string>
+    <string name="prominent_disclosure">പ്രധാന അറിയിപ്പ്</string>
+    <string name="accessibility_service_use">Accessibility Service ഉപയോഗം</string>
+    <string name="accessibility_disclosure_body">ഈ ആപ്പ് നിങ്ങൾ സൃഷ്ടിച്ച് ആരംഭിക്കുന്ന ടാപ്പും സ്വൈപ്പും പ്രവർത്തിപ്പിക്കാൻ മാത്രം Android Accessibility Service ഉപയോഗിക്കുന്നു.\n\nപ്രധാന വിവരങ്ങൾ:\n- നിങ്ങൾ സ്ക്രീനിൽ വയ്ക്കുന്ന ജെസ്ചറുകൾ മാത്രം സർവീസ് പ്രവർത്തിപ്പിക്കും.\n- പാസ്‌വേഡുകൾ, സന്ദേശങ്ങൾ, കാർഡ് വിവരം അല്ലെങ്കിൽ സ്ക്രീൻ ഉള്ളടക്കം വായിക്കില്ല.\n- വിൻഡോ ഉള്ളടക്കം അല്ലെങ്കിൽ കീസ്ട്രോക്ക് എടുക്കില്ല.\n- നിങ്ങളുടെ സമ്മതമില്ലാതെ സ്വയം പ്രവർത്തിക്കില്ല.\n- സിസ്റ്റം Accessibility സെറ്റിംഗിൽ എപ്പോൾ വേണമെങ്കിലും ഓഫാക്കാം.</string>
+    <string name="i_understand_continue">എനിക്ക് മനസ്സിലായി, തുടരുക</string>
+    <string name="overlay_permission_title">ഓവർലെ അനുമതി</string>
+    <string name="draw_over_other_apps">മറ്റു ആപ്പുകളുടെ മുകളിൽ കാണിക്കുക</string>
+    <string name="overlay_disclosure_body">ഓവർലെ അനുമതി മറ്റു ആപ്പുകളുടെ മുകളിൽ ഫ്ലോട്ടിംഗ് നിയന്ത്രണങ്ങൾ, ക്യാപ്ചർ ഗൈഡുകൾ, മാർക്കറുകൾ എന്നിവ കാണിക്കുന്നു.\n\nപ്രധാന വിവരങ്ങൾ:\n- സജീവമായിരിക്കുമ്പോൾ ഓവർലെ കാണാം.\n- എപ്പോൾ വേണമെങ്കിലും അടയ്ക്കാം.\n- ഓവർലെ സ്ക്രീൻ, ഓഡിയോ, വീഡിയോ അല്ലെങ്കിൽ കീ പ്രസ്സ് റെക്കോർഡ് ചെയ്യില്ല.</string>
+    <string name="safety_control_guide">സുരക്ഷയും നിയന്ത്രണവും</string>
+    <string name="you_are_in_control">നിയന്ത്രണം നിങ്ങളുടെ കൈയിൽ</string>
+    <string name="safety_guide_body">സുരക്ഷിത അനുഭവത്തിനായി ഇവ ഓർക്കുക:\n\n- അടിയന്തര നിർത്തൽ: ഫ്ലോട്ടിംഗ് FAB അല്ലെങ്കിൽ നോട്ടിഫിക്കേഷനിലെ STOP അമർത്തുക.\n- ലോക്ക് സ്ക്രീൻ ഓട്ടോ-സ്റ്റോപ്പ്: ഉപകരണം ലോക്ക് ചെയ്യുകയോ സ്ക്രീൻ ഓഫ് ആകുകയോ ചെയ്താൽ ക്ലിക്കർ നിർത്തും.\n- പരമാവധി സമയം: ടൈമ്ഡ് റൺ 60 മിനിറ്റായി പരിമിതമാണ്.\n- ദൃശ്യമാകുന്ന UI: ഓട്ടോമേഷൻ മറഞ്ഞോ രഹസ്യമായോ പ്രവർത്തിക്കില്ല.</string>
+    <string name="im_ready">ഞാൻ തയ്യാറാണ്</string>
+    <string name="settings">സെറ്റിംഗ്സ്</string>
+    <string name="general">പൊതു</string>
+    <string name="save">സേവ് ചെയ്യുക</string>
+    <string name="cancel">റദ്ദാക്കുക</string>
+</resources>

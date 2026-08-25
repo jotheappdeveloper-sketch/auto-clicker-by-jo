@@ -1,0 +1,26 @@
+<resources>
+    <string name="welcome_title">Auto Clicker By Jo</string>
+    <string name="welcome_description">आपके बनाए हुए टैप, स्वाइप, फ्लोटिंग कंट्रोल, वॉल्यूम लॉक और बैटरी फुल अलार्म के लिए सरल उपयोगिता।</string>
+    <string name="get_started">शुरू करें</string>
+    <string name="language_screen_title">ऐप भाषा चुनें</string>
+    <string name="language_screen_subtitle">Auto Clicker By Jo में उपयोग करने वाली भाषा चुनें।</string>
+    <string name="language_continue">जारी रखें</string>
+    <string name="language">भाषा</string>
+    <string name="change_language">भाषा बदलें</string>
+    <string name="language_changed_message">भाषा अपडेट हो गई</string>
+    <string name="prominent_disclosure">महत्वपूर्ण जानकारी</string>
+    <string name="accessibility_service_use">एक्सेसिबिलिटी सर्विस का उपयोग</string>
+    <string name="accessibility_disclosure_body">यह ऐप केवल आपके बनाए और शुरू किए गए टैप और स्वाइप चलाने के लिए Android Accessibility Service का उपयोग करता है।\n\nमहत्वपूर्ण बातें:\n- सर्विस केवल स्क्रीन पर रखे गए जेस्चर चलाती है।\n- यह पासवर्ड, संदेश, कार्ड जानकारी या स्क्रीन सामग्री नहीं पढ़ता।\n- यह विंडो सामग्री या कीस्ट्रोक नहीं लेता।\n- यह आपकी अनुमति के बिना अपने आप कार्रवाई नहीं करता।\n- आप इसे सिस्टम Accessibility सेटिंग में कभी भी बंद कर सकते हैं।</string>
+    <string name="i_understand_continue">मैं समझ गया, जारी रखें</string>
+    <string name="overlay_permission_title">ओवरले अनुमति</string>
+    <string name="draw_over_other_apps">अन्य ऐप्स के ऊपर दिखाएं</string>
+    <string name="overlay_disclosure_body">ओवरले अनुमति से अन्य ऐप्स के ऊपर फ्लोटिंग कंट्रोल, कैप्चर गाइड और मार्कर दिखते हैं।\n\nमहत्वपूर्ण बातें:\n- सक्रिय होने पर ओवरले दिखाई देता है।\n- आप इसे कभी भी बंद कर सकते हैं।\n- ओवरले स्क्रीन सामग्री, ऑडियो, वीडियो या की प्रेस रिकॉर्ड नहीं करता।</string>
+    <string name="safety_control_guide">सुरक्षा और नियंत्रण गाइड</string>
+    <string name="you_are_in_control">नियंत्रण आपके पास है</string>
+    <string name="safety_guide_body">सुरक्षित अनुभव के लिए ये बातें याद रखें:\n\n- इमरजेंसी स्टॉप: फ्लोटिंग FAB या नोटिफिकेशन में STOP दबाकर ऑटोमेशन रोकें।\n- लॉक स्क्रीन ऑटो-स्टॉप: डिवाइस लॉक या स्क्रीन बंद होने पर क्लिकर रुक जाता है।\n- अधिकतम समय: टाइम्ड रन अधिकतम 60 मिनट तक सीमित हैं।\n- दिखाई देने वाला UI: ऑटोमेशन छुपकर या गुप्त बैकग्राउंड में नहीं चलता।</string>
+    <string name="im_ready">मैं तैयार हूं</string>
+    <string name="settings">सेटिंग्स</string>
+    <string name="general">सामान्य</string>
+    <string name="save">सेव करें</string>
+    <string name="cancel">रद्द करें</string>
+</resources>

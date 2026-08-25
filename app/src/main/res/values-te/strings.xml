@@ -1,0 +1,26 @@
+<resources>
+    <string name="welcome_title">Auto Clicker By Jo</string>
+    <string name="welcome_description">మీరు సృష్టించిన ట్యాప్‌లు, స్వైప్‌లు, ఫ్లోటింగ్ కంట్రోల్స్, వాల్యూమ్ లాక్ మరియు బ్యాటరీ ఫుల్ అలారం కోసం సులభమైన యాప్.</string>
+    <string name="get_started">ప్రారంభించండి</string>
+    <string name="language_screen_title">యాప్ భాషను ఎంచుకోండి</string>
+    <string name="language_screen_subtitle">Auto Clicker By Jo లో ఉపయోగించాలనుకునే భాషను ఎంచుకోండి.</string>
+    <string name="language_continue">కొనసాగించండి</string>
+    <string name="language">భాష</string>
+    <string name="change_language">భాష మార్చండి</string>
+    <string name="language_changed_message">భాష నవీకరించబడింది</string>
+    <string name="prominent_disclosure">ముఖ్యమైన ప్రకటన</string>
+    <string name="accessibility_service_use">Accessibility Service వినియోగం</string>
+    <string name="accessibility_disclosure_body">ఈ యాప్ మీరు సృష్టించి ప్రారంభించిన ట్యాప్ మరియు స్వైప్ చర్యలకే Android Accessibility Service ను ఉపయోగిస్తుంది।\n\nముఖ్యమైన వివరాలు:\n- మీరు స్క్రీన్ పై ఉంచిన జెస్చర్లను మాత్రమే నడుపుతుంది।\n- పాస్‌వర్డ్‌లు, సందేశాలు, కార్డు వివరాలు లేదా స్క్రీన్ కంటెంట్ చదవదు।\n- విండో కంటెంట్ లేదా కీస్ట్రోక్‌లను తీసుకోదు।\n- మీ అనుమతి లేకుండా స్వయంగా చర్యలు చేయదు।\n- సిస్టమ్ Accessibility సెట్టింగ్స్ లో ఎప్పుడైనా ఆపవచ్చు।</string>
+    <string name="i_understand_continue">నాకు అర్థమైంది, కొనసాగించండి</string>
+    <string name="overlay_permission_title">ఓవర్లే అనుమతి</string>
+    <string name="draw_over_other_apps">ఇతర యాప్‌లపై చూపించు</string>
+    <string name="overlay_disclosure_body">ఓవర్లే అనుమతి ఇతర యాప్‌లపై ఫ్లోటింగ్ కంట్రోల్స్, క్యాప్చర్ గైడ్‌లు మరియు మార్కర్లను చూపిస్తుంది।\n\nముఖ్యమైన వివరాలు:\n- యాక్టివ్ లో ఉన్నప్పుడు ఓవర్లే కనిపిస్తుంది।\n- ఎప్పుడైనా మూసివేయవచ్చు।\n- స్క్రీన్, ఆడియో, వీడియో లేదా కీ ప్రెస్‌లను రికార్డ్ చేయదు।</string>
+    <string name="safety_control_guide">భద్రత మరియు నియంత్రణ గైడ్</string>
+    <string name="you_are_in_control">నియంత్రణ మీ చేతుల్లో ఉంది</string>
+    <string name="safety_guide_body">సురక్షిత అనుభవం కోసం ఇవి గుర్తుంచుకోండి:\n\n- అత్యవసర ఆపు: ఫ్లోటింగ్ FAB లేదా నోటిఫికేషన్ లో STOP నొక్కండి।\n- లాక్ స్క్రీన్ ఆటో-స్టాప్: డివైస్ లాక్ అయితే లేదా స్క్రీన్ ఆఫ్ అయితే క్లికర్ ఆగుతుంది।\n- గరిష్ఠ సమయం: టైమ్డ్ రన్స్ 60 నిమిషాలకు పరిమితం।\n- కనిపించే UI: ఆటోమేషన్ దాచిపెట్టి లేదా రహస్యంగా నడవదు।</string>
+    <string name="im_ready">నేను సిద్ధంగా ఉన్నాను</string>
+    <string name="settings">సెట్టింగ్స్</string>
+    <string name="general">సాధారణ</string>
+    <string name="save">సేవ్ చేయండి</string>
+    <string name="cancel">రద్దు</string>
+</resources>

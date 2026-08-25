@@ -1,0 +1,26 @@
+<resources>
+    <string name="welcome_title">Auto Clicker By Jo</string>
+    <string name="welcome_description">ನೀವು ರಚಿಸಿದ ಟ್ಯಾಪ್, ಸ್ವೈಪ್, ಫ್ಲೋಟಿಂಗ್ ಕಂಟ್ರೋಲ್, ವಾಲ್ಯೂಮ್ ಲಾಕ್ ಮತ್ತು ಬ್ಯಾಟರಿ ಫುಲ್ ಅಲಾರ್ಮ್‌ಗಾಗಿ ಸರಳ ಸಾಧನ.</string>
+    <string name="get_started">ಪ್ರಾರಂಭಿಸಿ</string>
+    <string name="language_screen_title">ಆಪ್ ಭಾಷೆ ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="language_screen_subtitle">Auto Clicker By Jo ನಲ್ಲಿ ಬಳಸಬೇಕಾದ ಭಾಷೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ.</string>
+    <string name="language_continue">ಮುಂದುವರಿಸಿ</string>
+    <string name="language">ಭಾಷೆ</string>
+    <string name="change_language">ಭಾಷೆ ಬದಲಿಸಿ</string>
+    <string name="language_changed_message">ಭಾಷೆ ನವೀಕರಿಸಲಾಗಿದೆ</string>
+    <string name="prominent_disclosure">ಪ್ರಮುಖ ಮಾಹಿತಿ</string>
+    <string name="accessibility_service_use">Accessibility Service ಬಳಕೆ</string>
+    <string name="accessibility_disclosure_body">ಈ ಆಪ್ ನೀವು ರಚಿಸಿ ಪ್ರಾರಂಭಿಸುವ ಟ್ಯಾಪ್ ಮತ್ತು ಸ್ವೈಪ್ ಕ್ರಿಯೆಗಳಿಗಷ್ಟೇ Android Accessibility Service ಬಳಸುತ್ತದೆ.\n\nಪ್ರಮುಖ ವಿವರಗಳು:\n- ನೀವು ಪರದೆಯಲ್ಲಿ ಇಡುವ ಜೇಶ್ಚರ್‌ಗಳನ್ನು ಮಾತ್ರ ಸೇವೆ ನಡೆಸುತ್ತದೆ.\n- ಪಾಸ್‌ವರ್ಡ್, ಸಂದೇಶ, ಕಾರ್ಡ್ ಮಾಹಿತಿ ಅಥವಾ ಪರದೆ ವಿಷಯ ಓದುತ್ತಿಲ್ಲ.\n- ವಿಂಡೋ ವಿಷಯ ಅಥವಾ ಕೀಸ್ಟ್ರೋಕ್ ತೆಗೆದುಕೊಳ್ಳುವುದಿಲ್ಲ.\n- ನಿಮ್ಮ ಒಪ್ಪಿಗೆ ಇಲ್ಲದೆ ಸ್ವಯಂ ಕ್ರಿಯೆ ಮಾಡುವುದಿಲ್ಲ.\n- ಸಿಸ್ಟಂ Accessibility ಸೆಟ್ಟಿಂಗ್‌ನಲ್ಲಿ ಯಾವಾಗ ಬೇಕಾದರೂ ಆಫ್ ಮಾಡಬಹುದು.</string>
+    <string name="i_understand_continue">ನನಗೆ ಅರ್ಥವಾಯಿತು, ಮುಂದುವರಿಸಿ</string>
+    <string name="overlay_permission_title">ಓವರ್ಲೇ ಅನುಮತಿ</string>
+    <string name="draw_over_other_apps">ಇತರೆ ಆಪ್‌ಗಳ ಮೇಲೆ ತೋರಿಸಿ</string>
+    <string name="overlay_disclosure_body">ಓವರ್ಲೇ ಅನುಮತಿ ಇತರೆ ಆಪ್‌ಗಳ ಮೇಲೆ ಫ್ಲೋಟಿಂಗ್ ಕಂಟ್ರೋಲ್, ಕ್ಯಾಪ್ಚರ್ ಗೈಡ್ ಮತ್ತು ಮಾರ್ಕರ್‌ಗಳನ್ನು ತೋರಿಸುತ್ತದೆ.\n\nಪ್ರಮುಖ ವಿವರಗಳು:\n- ಸಕ್ರಿಯವಾಗಿದ್ದಾಗ ಓವರ್ಲೇ ಕಾಣುತ್ತದೆ.\n- ನೀವು ಯಾವಾಗ ಬೇಕಾದರೂ ಮುಚ್ಚಬಹುದು.\n- ಓವರ್ಲೇ ಪರದೆ, ಆಡಿಯೋ, ವಿಡಿಯೋ ಅಥವಾ ಕೀ ಪ್ರೆಸ್ ದಾಖಲಿಸುವುದಿಲ್ಲ.</string>
+    <string name="safety_control_guide">ಸುರಕ್ಷತೆ ಮತ್ತು ನಿಯಂತ್ರಣ ಮಾರ್ಗದರ್ಶಿ</string>
+    <string name="you_are_in_control">ನಿಯಂತ್ರಣ ನಿಮ್ಮಲ್ಲಿದೆ</string>
+    <string name="safety_guide_body">ಸುರಕ್ಷಿತ ಅನುಭವಕ್ಕಾಗಿ ಇವುಗಳನ್ನು ನೆನಪಿಡಿ:\n\n- ತುರ್ತು ನಿಲ್ಲಿಸಿ: ಫ್ಲೋಟಿಂಗ್ FAB ಅಥವಾ ನೋಟಿಫಿಕೇಶನ್‌ನ STOP ಒತ್ತಿ.\n- ಲಾಕ್ ಸ್ಕ್ರೀನ್ ಆಟೋ-ಸ್ಟಾಪ್: ಡಿವೈಸ್ ಲಾಕ್ ಆದಾಗ ಅಥವಾ ಪರದೆ ಆಫ್ ಆದಾಗ ಕ್ಲಿಕ್ಕರ್ ನಿಲ್ಲುತ್ತದೆ.\n- ಗರಿಷ್ಠ ಸಮಯ: ಟೈಮ್ಡ್ ರನ್ 60 ನಿಮಿಷಗಳಿಗೆ ಸೀಮಿತ.\n- ಕಾಣುವ UI: ಆಟೊಮೇಶನ್ ಮರೆಮಾಡಿ ಅಥವಾ ರಹಸ್ಯವಾಗಿ ನಡೆಯುವುದಿಲ್ಲ.</string>
+    <string name="im_ready">ನಾನು ಸಿದ್ಧನಿದ್ದೇನೆ</string>
+    <string name="settings">ಸೆಟ್ಟಿಂಗ್ಸ್</string>
+    <string name="general">ಸಾಮಾನ್ಯ</string>
+    <string name="save">ಸೇವ್ ಮಾಡಿ</string>
+    <string name="cancel">ರದ್ದು</string>
+</resources>

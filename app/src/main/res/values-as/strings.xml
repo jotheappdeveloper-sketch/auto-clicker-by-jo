@@ -1,0 +1,26 @@
+<resources>
+    <string name="welcome_title">Auto Clicker By Jo</string>
+    <string name="welcome_description">আপুনি সৃষ্টি কৰা টেপ, স্বাইপ, ফ্লোটিং কন্ট্ৰল, ভলিউম লক আৰু বেটাৰী ফুল এলাৰ্মৰ বাবে সহজ সঁজুলি।</string>
+    <string name="get_started">আৰম্ভ কৰক</string>
+    <string name="language_screen_title">এপৰ ভাষা বাছক</string>
+    <string name="language_screen_subtitle">Auto Clicker By Jo-ত ব্যৱহাৰ কৰিবলগীয়া ভাষা বাছক।</string>
+    <string name="language_continue">অব্যাহত ৰাখক</string>
+    <string name="language">ভাষা</string>
+    <string name="change_language">ভাষা সলনি কৰক</string>
+    <string name="language_changed_message">ভাষা আপডেট হ’ল</string>
+    <string name="prominent_disclosure">গুৰুত্বপূর্ণ তথ্য</string>
+    <string name="accessibility_service_use">Accessibility Service ব্যৱহাৰ</string>
+    <string name="accessibility_disclosure_body">এই এপে কেৱল আপুনি সৃষ্টি কৰি আৰম্ভ কৰা টেপ আৰু স্বাইপ চলাবলৈ Android Accessibility Service ব্যৱহাৰ কৰে।\n\nগুৰুত্বপূর্ণ তথ্য:\n- সেৱাই কেৱল স্ক্ৰিনত থোৱা জেস্চাৰ চলায়।\n- পাছৱৰ্ড, বাৰ্তা, কাৰ্ড তথ্য বা স্ক্ৰিন বিষয়বস্তু নপঢ়ে।\n- উইণ্ডো বিষয়বস্তু বা কীস্ট্ৰোক নলয়।\n- আপোনাৰ সন্মতি অবিহনে নিজে কাম নকৰে।\n- সিস্টেম Accessibility ছেটিংত যিকোনো সময়ত বন্ধ কৰিব পাৰে।</string>
+    <string name="i_understand_continue">মই বুজিলোঁ, আগবাঢ়ক</string>
+    <string name="overlay_permission_title">ওভাৰলে অনুমতি</string>
+    <string name="draw_over_other_apps">অন্য এপৰ ওপৰত দেখুৱাওক</string>
+    <string name="overlay_disclosure_body">ওভাৰলে অনুমতিয়ে অন্য এপৰ ওপৰত ফ্লোটিং কন্ট্ৰল, কেপচাৰ গাইড আৰু মাৰ্কাৰ দেখুৱায়।\n\nগুৰুত্বপূর্ণ তথ্য:\n- সক্ৰিয় থাকিলে ওভাৰলে দেখা যায়।\n- আপুনি যিকোনো সময়ত বন্ধ কৰিব পাৰে।\n- ওভাৰলে স্ক্ৰিন, অডিঅ, ভিডিঅ বা কী প্ৰেছ ৰেকৰ্ড নকৰে।</string>
+    <string name="safety_control_guide">সুৰক্ষা আৰু নিয়ন্ত্ৰণ গাইড</string>
+    <string name="you_are_in_control">নিয়ন্ত্ৰণ আপোনাৰ হাতত</string>
+    <string name="safety_guide_body">সুৰক্ষিত অভিজ্ঞতাৰ বাবে এইবোৰ মনত ৰাখক:\n\n- জৰুৰী বন্ধ: ফ্লোটিং FAB বা নটিফিকেশ্যনৰ STOP টিপক।\n- লক স্ক্ৰিন অটো-স্টপ: ডিভাইচ লক বা স্ক্ৰিন বন্ধ হ’লে ক্লিকাৰ ৰয়।\n- সৰ্বাধিক সময়: টাইমড ৰান 60 মিনিটলৈ সীমিত।\n- দৃশ্যমান UI: অটোমেশন লুকাই বা গোপনে নচলে।</string>
+    <string name="im_ready">মই সাজু</string>
+    <string name="settings">ছেটিংছ</string>
+    <string name="general">সাধাৰণ</string>
+    <string name="save">ছেভ কৰক</string>
+    <string name="cancel">বাতিল</string>
+</resources>

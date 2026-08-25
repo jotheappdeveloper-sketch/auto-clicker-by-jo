@@ -1,0 +1,26 @@
+<resources>
+    <string name="welcome_title">Auto Clicker By Jo</string>
+    <string name="welcome_description">तुम्ही तयार केलेल्या टॅप, स्वाइप, फ्लोटिंग कंट्रोल, व्हॉल्यूम लॉक आणि बॅटरी फुल अलार्मसाठी सोपे साधन.</string>
+    <string name="get_started">सुरू करा</string>
+    <string name="language_screen_title">अॅप भाषा निवडा</string>
+    <string name="language_screen_subtitle">Auto Clicker By Jo मध्ये वापरायची भाषा निवडा.</string>
+    <string name="language_continue">पुढे जा</string>
+    <string name="language">भाषा</string>
+    <string name="change_language">भाषा बदला</string>
+    <string name="language_changed_message">भाषा अपडेट झाली</string>
+    <string name="prominent_disclosure">महत्त्वाची माहिती</string>
+    <string name="accessibility_service_use">Accessibility Service वापर</string>
+    <string name="accessibility_disclosure_body">हे अॅप फक्त तुम्ही तयार करून सुरू केलेले टॅप आणि स्वाइप चालवण्यासाठी Android Accessibility Service वापरते.\n\nमहत्त्वाचे तपशील:\n- सेवा फक्त तुम्ही स्क्रीनवर ठेवलेले जेस्चर चालवते.\n- पासवर्ड, संदेश, कार्ड माहिती किंवा स्क्रीन सामग्री वाचत नाही.\n- विंडो सामग्री किंवा कीस्ट्रोक घेत नाही.\n- तुमच्या संमतीशिवाय स्वतःहून कृती करत नाही.\n- सिस्टम Accessibility सेटिंगमध्ये कधीही बंद करू शकता.</string>
+    <string name="i_understand_continue">मला समजले, पुढे जा</string>
+    <string name="overlay_permission_title">ओव्हरले परवानगी</string>
+    <string name="draw_over_other_apps">इतर अॅप्सवर दाखवा</string>
+    <string name="overlay_disclosure_body">ओव्हरले परवानगी इतर अॅप्सवर फ्लोटिंग कंट्रोल, कॅप्चर गाइड आणि मार्कर दाखवते.\n\nमहत्त्वाचे तपशील:\n- सक्रिय असताना ओव्हरले दिसते.\n- तुम्ही ते कधीही बंद करू शकता.\n- ओव्हरले स्क्रीन, ऑडिओ, व्हिडिओ किंवा की प्रेस रेकॉर्ड करत नाही.</string>
+    <string name="safety_control_guide">सुरक्षा आणि नियंत्रण मार्गदर्शक</string>
+    <string name="you_are_in_control">नियंत्रण तुमच्याकडे आहे</string>
+    <string name="safety_guide_body">सुरक्षित अनुभवासाठी या गोष्टी लक्षात ठेवा:\n\n- इमर्जन्सी स्टॉप: फ्लोटिंग FAB किंवा नोटिफिकेशनमधील STOP दाबा.\n- लॉक स्क्रीन ऑटो-स्टॉप: डिव्हाइस लॉक झाले किंवा स्क्रीन बंद झाली की क्लिकर थांबतो.\n- कमाल वेळ: टाइम्ड रन 60 मिनिटांपर्यंत मर्यादित आहेत.\n- दिसणारा UI: ऑटोमेशन लपून किंवा गुप्तपणे चालत नाही.</string>
+    <string name="im_ready">मी तयार आहे</string>
+    <string name="settings">सेटिंग्ज</string>
+    <string name="general">सामान्य</string>
+    <string name="save">सेव्ह करा</string>
+    <string name="cancel">रद्द करा</string>
+</resources>
